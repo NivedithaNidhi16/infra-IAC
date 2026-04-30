@@ -1,0 +1,12 @@
+# Terraform local files — never commit these
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+crash.log
+
+# Lock file — always commit this
+!.terraform.lock.hcl
+
+# Sensitive var files
+*.tfvars.backup
